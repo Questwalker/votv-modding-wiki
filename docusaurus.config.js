@@ -50,7 +50,7 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           editUrl: 'https://github.com/Questwalker/votv-modding-wiki/tree/main/',
-          exclude: ['./blueprint-modding/modding-with-voidmod/**'],
+          exclude: ['./creating-mods/blueprint-modding/modding-with-voidmod/**'],
           // sidebarCollapsed: false
         },
         theme: {
@@ -86,9 +86,15 @@ const config = {
         items: [
           {
             type: 'docSidebar',
-            sidebarId: 'docsSidebar',
+            sidebarId: 'installingSidebar',
             position: 'left',
-            label: 'Documentation',
+            label: 'Installing Mods',
+          },
+          {
+            type: 'docSidebar',
+            sidebarId: 'creatingSidebar',
+            position: 'left',
+            label: 'Creating Mods',
           },
           {
             type: 'localeDropdown',

@@ -20,7 +20,7 @@
   --ifm-color-primary-light: #538ce9;
   --ifm-color-primary-lighter: #72a1ed;
   --ifm-color-primary-lightest: #9abcf2; */
-  --ifm-color-primary: #2e6885;
+  --ifm-color-primary: #c86400;
   --ifm-color-primary-dark: #295f78;
   --ifm-color-primary-darker: #276171;
   --ifm-color-primary-darkest: #20525d;
@@ -41,7 +41,7 @@
   --ifm-color-primary-light: #29d5b0;
   --ifm-color-primary-lighter: #32d8b4;
   --ifm-color-primary-lightest: #4fddbf; */
-  --ifm-color-primary: #25adc2;
+  --ifm-color-primary: #fd7b00;
   --ifm-color-primary-dark: #2195af;
   --ifm-color-primary-darker: #1f95a5;
   --ifm-color-primary-darkest: #1a7288;
@@ -118,4 +118,65 @@ blockquote {
   border-left-width: 4px;
   border-radius: 16px;
   padding: 16px
+}
+
+/* Desktop navbar: navigation | centered search | utilities */
+.wiki-navbar__center {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+@media (min-width: 997px) {
+  .wiki-navbar__inner {
+    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 34rem) minmax(0, 1fr);
+  }
+
+  .wiki-navbar__inner > .navbar__items {
+    min-width: 0;
+  }
+
+  .wiki-navbar__inner > .navbar__items--right {
+    justify-self: end;
+  }
+
+  .wiki-navbar__center,
+  .wiki-navbar__center > div,
+  .wiki-navbar__center .navbar__search,
+  .wiki-navbar__center .navbar__search-input {
+    width: 100%;
+  }
+
+  .wiki-navbar__center .navbar__search-input {
+    display: block;
+  }
+
+  /*
+   * The local-search library wraps the input in an inline-block span the first
+   * time it loads (normally on hover). Keep that generated wrapper the same
+   * width as the centre column instead of letting it shrink to the default
+   * search-input width.
+   */
+  .wiki-navbar__center .navbar__search > span {
+    display: block !important;
+    width: 100% !important;
+  }
+}
+
+/* Preserve the stock mobile behavior. */
+@media (max-width: 996px) {
+  .wiki-navbar__color-mode {
+    display: none;
+  }
+}
+
+/* Keep the mobile search field usable even when it is not focused. */
+@media (max-width: 576px) {
+  .wiki-navbar__center .navbar__search-input,
+  .wiki-navbar__center .navbar__search-input:not(:focus) {
+    width: min(14rem, calc(100vw - 9rem));
+  }
 }
