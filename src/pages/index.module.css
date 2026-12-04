@@ -21,3 +21,15 @@
   align-items: center;
   justify-content: center;
 }
+
+.about {
+  max-width: 750px;
+  margin: 2rem auto 0;
+  color: white;
+  text-shadow: 2px 2px 0 #000;
+}
+
+.about ul {
+  display: inline-block;
+  text-align: left;
+}
