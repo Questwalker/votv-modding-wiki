@@ -115,7 +115,7 @@ const config = {
             items: [
               {
                 label: 'Tutorial', // TODO: Change when docs are filled in. Point towards "Welcome", "Installing Mods", and "Creating Mods" sections
-                to: '/docs/welcome',
+                to: '/docs/installing-mods/welcome',
               },
             ],
           },
