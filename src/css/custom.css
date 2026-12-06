@@ -172,3 +172,17 @@ blockquote {
     display: none;
   }
 }
+@media (min-width: 997px) and (max-width: 1580px) {
+  .wiki-navbar__inner {
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    gap: 1rem;
+  }
+
+  .wiki-navbar__inner .navbar__brand {
+    flex-shrink: 0;
+  }
+
+  .wiki-navbar__inner .navbar__link {
+    white-space: nowrap;
+  }
+}
