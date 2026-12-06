@@ -172,11 +172,3 @@ blockquote {
     display: none;
   }
 }
-
-/* Keep the mobile search field usable even when it is not focused. */
-@media (max-width: 576px) {
-  .wiki-navbar__center .navbar__search-input,
-  .wiki-navbar__center .navbar__search-input:not(:focus) {
-    width: min(14rem, calc(100vw - 9rem));
-  }
-}
