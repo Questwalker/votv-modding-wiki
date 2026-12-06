@@ -174,8 +174,15 @@ blockquote {
 }
 @media (min-width: 997px) and (max-width: 1580px) {
   .wiki-navbar__inner {
-    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    align-items: center;
+    display: grid;
+    grid-template-columns: minmax(max-content, 1fr) minmax(0, 34rem) minmax(max-content, 1fr);
     gap: 1rem;
+  }
+
+  .wiki-navbar__center {
+    max-width: 34rem;
+    justify-self: center;
   }
 
   .wiki-navbar__inner .navbar__brand {
