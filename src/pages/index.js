@@ -47,38 +47,3 @@ export default function Home() {
   );
 }
 
-/*This was a test of the Welcome info being on the home screen*/
-function Welcome() {
-  return (
-      <main className={styles.about}>
-        <h2>About the Wiki</h2>
-
-        <p>This wiki will help you:</p>
-
-        <ul>
-          <li>Install mods</li>
-          <li>Create your own mods</li>
-          <li>Troubleshoot issues</li>
-        </ul>
-
-        <p>
-          Use the navigation at the top to choose a section, then use the
-          sidebar to find the guide you need.
-        </p>
-
-        <p>
-          This documentation is maintained by Questwalker (@questwalker on
-          Discord) and the modding community. Report issues in the
-          EternityDev Discord.
-        </p>
-
-        <p>
-          Want to help? Check out the{' '}
-          <a href="https://github.com/Questwalker/votv-modding-wiki?tab=readme-ov-file#contributing">
-            contributing directions
-          </a>.
-          Any kind of contribution is greatly appreciated!
-        </p>
-      </main>
-  );
-}
