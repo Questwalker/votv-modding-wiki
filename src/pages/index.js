@@ -25,14 +25,16 @@ function HomepageHeader() {
           </Link>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/welcome">
-            Get Started Modding Here
+            to="/docs/creating-mods/modding-intro">
+            Get Creating Mods Here
           </Link>
         </div>
       </div>
     </header>
   );
 }
+
+<HomepageHeader />
 
 export default function Home() {
   const {siteConfig} = useDocusaurusContext();
@@ -44,3 +46,4 @@ export default function Home() {
     </Layout>
   );
 }
+
